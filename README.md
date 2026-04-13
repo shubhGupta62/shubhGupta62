@@ -24,6 +24,6 @@ I specialize in developing **Machine Learning models, Computer Vision systems, a
 - Automated workflows reducing manual effort by up to 60%  
 
 **Let's Connect**  
-- LinkedIn: https://linkedin.com/in/shubh-gupta  
+- LinkedIn: https://www.linkedin.com/in/shubh-gupta-084989274/
 - Email: shubhgupta0508@gmail.com  
  
