@@ -3,16 +3,15 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1200&color=1F4068&center=true&vCenter=true&width=650&lines=AI+%7C+Machine+Learning+Engineer;Computer+Vision+%26+NLP+Enthusiast;Building+Scalable+AI+Solutions;Turning+Ideas+into+Real+Projects" />
 </p>
----
 
-🎓 B.Tech Artificial Intelligence Student at BIT Mesra  
-💻 Passionate about building real-world AI/ML systems and intelligent applications  
+B.Tech Artificial Intelligence Student at BIT Mesra  
+Passionate about building real-world AI/ML systems and intelligent applications  
 
 I specialize in developing **Machine Learning models, Computer Vision systems, and AI-powered applications** with hands-on experience in **Deep Learning, NLP, LLMs, and end-to-end ML pipelines**. I enjoy solving real-world problems using data-driven approaches and modern AI technologies.
 
 ---
 
-## 🛠 Core Skills & Technologies 
+## Core Skills & Technologies 
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -79,4 +78,8 @@ I specialize in developing **Machine Learning models, Computer Vision systems, a
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=shubhGupta62&show_icons=true&theme=default" />
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shubhGupta62&layout=compact" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/shubhGupta62/shubhGupta62-output/blob/output/github-contribution-grid-snake.svg" />
 </p>
