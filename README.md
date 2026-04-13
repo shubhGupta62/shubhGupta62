@@ -25,5 +25,11 @@ I specialize in developing **Machine Learning models, Computer Vision systems, a
 
 **Let's Connect**  
 - LinkedIn: https://www.linkedin.com/in/shubh-gupta-084989274/
-- Email: shubhgupta0508@gmail.com  
+- Email: shubhgupta0508@gmail.com
+
+## GitHub Stats
+
+![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shubhGupta62&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shubhGupta62&layout=compact)
  
